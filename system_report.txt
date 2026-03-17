@@ -1,0 +1,7 @@
+
+    OS: win32
+    Architecture: x64
+    CPU Count: 12
+    Total RAM: 15.71 GB
+    Free RAM: 5371.05 MB
+        
